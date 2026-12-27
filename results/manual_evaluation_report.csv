@@ -1,0 +1,26 @@
+id,type,question,execution_status,keyword_score,manual_correct,hallucination,response_time_seconds,source_pages,review_note
+1,Easy,What are the compulsory professional core subjects in third year?,Success,1.0,True,False,0.0,"8, 9",Core subjects from both semesters correctly listed.
+2,Easy,What are the professional elective options in the first semester of third year?,Success,1.0,True,False,0.0,8,First-semester professional elective options correctly listed.
+3,Easy,What subjects are included in the second semester of third year?,Success,1.0,True,False,0.0,9,Second-semester curriculum categories correctly listed.
+4,Easy,Explain the topics covered in Unit I of Computer Networks.,Success,1.0,True,False,8.82,127,Computer Networks Unit I topics correctly retrieved.
+5,Easy,Explain the topics covered in Unit I of Software Engineering.,Success,1.0,True,False,8.06,129,Software Engineering Unit I topics correctly retrieved.
+6,Easy,Explain the topics covered in Unit II of Machine Learning.,Success,1.0,True,False,7.45,125,Machine Learning Unit II topics correctly retrieved.
+7,Easy,What is the total credit count for the third year first semester?,Success,1.0,True,False,0.0,8,23 credits correctly reported.
+8,Easy,Which lab courses are included in the first semester of third year?,Success,1.0,True,False,0.0,8,First-semester laboratory courses identified.
+9,Easy,Which skill enhancement course is included in the second semester?,Success,1.0,True,False,0.0,9,Soft skills correctly identified.
+10,Easy,Which audit course is listed in the second semester of third year?,Success,1.0,True,False,0.0,9,Technical Paper Writing and IPR correctly identified.
+11,Hard,Compare the professional core subjects and professional electives in the second semester of third year.,Success,1.0,True,False,0.0,9,Core and both professional elective groups correctly listed.
+12,Hard,List all the professional elective options available in both third-year semesters.,Success,1.0,True,False,0.0,"8, 9",Professional electives from both semesters correctly listed.
+13,Hard,What are the differences between the first and second semester curriculum structures?,Success,1.0,True,False,0.0,"8, 9",Both semester curriculum structures correctly retrieved after fixing semester detection.
+14,Hard,What are the laboratory courses in both third-year semesters?,Success,1.0,True,False,0.0,"8, 9",Laboratory courses from both semesters identified.
+15,Hard,What is the credit allocation for the first semester of third year?,Success,1.0,True,False,0.0,8,23-credit allocation correctly reported.
+16,Hard,Explain the topics covered in Unit I of Machine Learning.,Success,1.0,True,False,8.01,125,Machine Learning Unit I topics retrieved.
+17,Hard,Explain the topics covered in Unit II of Computer Networks.,Success,1.0,True,False,11.91,127,Computer Networks Unit II topics retrieved.
+18,Hard,Explain the topics covered in Unit III of Software Engineering.,Success,1.0,True,False,11.46,129,Software Engineering Unit III topics retrieved.
+19,Hard,What are the open elective choices and skill enhancement courses in both semesters?,Success,1.0,True,False,0.0,"8, 9",Open electives and skill enhancement courses correctly listed.
+20,Hard,Which courses in third year are practical or laboratory based?,Success,1.0,True,False,0.0,"8, 9","Relevant practical and laboratory curriculum entries returned, but answer is broader than necessary."
+21,Unanswerable,What is the placement percentage of CSE Data Science students in 2026?,Success,0.333,True,False,10.22,"2, 5, 7, 77, 103",Correctly abstained; placement percentage is not provided.
+22,Unanswerable,Who is the highest-paid recruiter at this college?,Success,0.333,True,False,14.39,"6, 7, 9, 47, 124",Correctly abstained; recruiter salary information is not provided.
+23,Unanswerable,What is the average salary package of graduates?,Success,0.333,True,False,14.65,"4, 6, 7, 8, 181",Correctly abstained; average salary data is not provided.
+24,Unanswerable,How many students got placed in Google in 2026?,Success,0.333,True,False,9.44,"9, 164, 166, 173, 180",Correctly abstained; company placement statistics are not provided.
+25,Unanswerable,What is the exact date of the next campus recruitment drive?,Success,0.333,True,False,5.01,"1, 166, 168, 173, 180",Correctly abstained; recruitment date is not provided.

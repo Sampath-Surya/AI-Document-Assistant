@@ -1,0 +1,16 @@
+{
+    "total_questions": 25,
+    "successful_executions": 25,
+    "manual_correct_answers": 25,
+    "manual_accuracy_percent": 100.0,
+    "easy_correct": 10,
+    "easy_total": 10,
+    "hard_correct": 10,
+    "hard_total": 10,
+    "unanswerable_correct_abstentions": 5,
+    "unanswerable_total": 5,
+    "correct_abstention_percent": 100.0,
+    "manually_identified_hallucinations": 0,
+    "manual_hallucination_rate_percent": 0.0,
+    "average_response_time_seconds": 4.38
+}

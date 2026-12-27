@@ -1,0 +1,367 @@
+id,type,question,answer,status,error,keyword_score,matched_keywords,response_time_seconds,memory_before_mb,memory_after_mb,memory_change_mb,source_pages
+1,Easy,What are the compulsory professional core subjects in third year?,"
+Third Year - I Semester
+
+Professional Core:
+- Machine Learning
+- Computer Networks
+- Software Engineering
+- Machine Learning Lab
+- Computer Networks Lab
+
+Third Year - II Semester
+
+Professional Core:
+- Deep Learning
+- Operating Systems
+- Data Visualization
+- Deep Learning Lab
+- Data Visualization Lab",Success,,1.0,"Machine Learning, Computer Networks, Software Engineering, Deep Learning, Operating Systems, Data Visualization",0.0,534.5,534.5,0.0,"8, 9"
+2,Easy,What are the professional elective options in the first semester of third year?,"
+Third Year - I Semester
+
+Professional Elective-I:
+- Automata Theory & Compiler Design
+- Object Oriented Analysis and Design
+- Soft Computing
+- Internet of Things
+- Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS",Success,,1.0,"Automata Theory, Object Oriented Analysis, Soft Computing, Internet of Things",0.0,534.51,534.51,0.0,8
+3,Easy,What subjects are included in the second semester of third year?,"
+Third Year - II Semester
+
+Professional Core:
+- Deep Learning
+- Operating Systems
+- Data Visualization
+- Deep Learning Lab
+- Data Visualization Lab
+
+Professional Elective-II:
+- Social Media Analytics
+- Cryptography & Network Security
+- Recommender Systems
+- Cloud Computing
+- Sensor Networks
+
+Professional Elective-III:
+- Software Project Management
+- Quantum Computing
+- Computer Vision
+- NoSQL databases
+- Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS
+
+Open Elective-II:
+- Open Elective-II (options not specified on this page)
+
+Skill Enhancement:
+- Soft skills
+
+Audit Course:
+- Technical Paper Writing & IPR",Success,,1.0,"Deep Learning, Operating Systems, Data Visualization",0.0,534.51,534.51,0.0,9
+4,Easy,Explain the topics covered in Unit I of Computer Networks.,"Unit I of Computer Networks covers the following topics:
+
+1. Introduction to Computer Networks
+2. Types of Computer Networks
+3. Reference Models - The OSI Reference Model
+4. The TCP/IP Reference Model
+5. A Critique of the OSI Model and Protocols
+6. A Critique of the TCP/IP Reference Model
+7. History of the Internet",Success,,1.0,"OSI, TCP/IP, History of the Internet",8.82,534.51,538.64,4.14,127
+5,Easy,Explain the topics covered in Unit I of Software Engineering.,"Unit I of Software Engineering covers the following topics:
+
+1. Evolution of Software Engineering
+2. Software Development Projects
+3. Exploratory Style of Software Developments
+4. Emergence of Software Engineering
+5. Notable Changes in Software Development Practices
+6. Computer System Engineering
+7. Software Life Cycle Models: Basic Concepts
+8. Waterfall Model and its Extensions
+9. Rapid Application Development
+10. Agile Development Model
+11. Spiral Model",Success,,1.0,"Waterfall, Agile, Spiral",8.06,538.64,540.14,1.5,129
+6,Easy,Explain the topics covered in Unit II of Machine Learning.,"Unit II of Machine Learning covers Nearest Neighbor-Based Models. This unit introduces proximity measures, distance measures, non-metric similarity functions, and proximity between binary patterns. It also discusses different classification algorithms based on distance measures, such as the K-Nearest Neighbor Classifier, Radius Distance Nearest Neighbor Algorithm, and KNN Regression. Additionally, the unit explores the performance of classifiers and regression algorithms.",Success,,1.0,"Nearest Neighbor, K-Nearest Neighbor, KNN Regression",7.45,540.14,540.14,0.0,125
+7,Easy,What is the total credit count for the third year first semester?,"
+Third Year - I Semester
+Total Credits: 23",Success,,1.0,23,0.0,540.14,540.14,0.0,8
+8,Easy,Which lab courses are included in the first semester of third year?,"
+Third Year - I Semester
+
+Professional Core:
+- Machine Learning
+- Computer Networks
+- Software Engineering
+- Machine Learning Lab
+- Computer Networks Lab
+
+Tinkering Lab:
+- User Interface Design using Flutter / SWAYAM Plus Android Application Development (with Flutter)",Success,,1.0,"Machine Learning Lab, Computer Networks Lab",0.0,540.14,540.14,0.0,8
+9,Easy,Which skill enhancement course is included in the second semester?,"
+Third Year - II Semester
+
+Skill Enhancement:
+- Soft skills",Success,,1.0,Soft skills,0.0,540.14,540.14,0.0,9
+10,Easy,Which audit course is listed in the second semester of third year?,"
+Third Year - II Semester
+
+Audit Course:
+- Technical Paper Writing & IPR",Success,,1.0,"Technical Paper Writing, IPR",0.0,540.14,540.14,0.0,9
+11,Hard,Compare the professional core subjects and professional electives in the second semester of third year.,"
+Third Year - II Semester
+
+Professional Core:
+- Deep Learning
+- Operating Systems
+- Data Visualization
+- Deep Learning Lab
+- Data Visualization Lab
+
+Professional Elective-II:
+- Social Media Analytics
+- Cryptography & Network Security
+- Recommender Systems
+- Cloud Computing
+- Sensor Networks
+
+Professional Elective-III:
+- Software Project Management
+- Quantum Computing
+- Computer Vision
+- NoSQL databases
+- Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS",Success,,1.0,"Professional Core, Professional Elective, Deep Learning, Computer Vision",0.0,540.14,540.14,0.0,9
+12,Hard,List all the professional elective options available in both third-year semesters.,"
+Third Year - I Semester
+
+Professional Elective-I:
+- Automata Theory & Compiler Design
+- Object Oriented Analysis and Design
+- Soft Computing
+- Internet of Things
+- Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS
+
+Third Year - II Semester
+
+Professional Elective-II:
+- Social Media Analytics
+- Cryptography & Network Security
+- Recommender Systems
+- Cloud Computing
+- Sensor Networks
+
+Professional Elective-III:
+- Software Project Management
+- Quantum Computing
+- Computer Vision
+- NoSQL databases
+- Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS",Success,,1.0,"Automata Theory, Social Media Analytics, Computer Vision, Cloud Computing",0.0,540.14,540.14,0.0,"8, 9"
+13,Hard,What are the differences between the first and second semester curriculum structures?,"
+Third Year - I Semester
+
+Professional Core:
+- Machine Learning
+- Computer Networks
+- Software Engineering
+- Machine Learning Lab
+- Computer Networks Lab
+
+Professional Elective-I:
+- Automata Theory & Compiler Design
+- Object Oriented Analysis and Design
+- Soft Computing
+- Internet of Things
+- Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS
+
+Open Elective-I:
+- Offered by Other Departments OR Entrepreneur Development & Venture Creation (ED&VC)
+
+Skill Enhancement:
+- Full Stack Development-I / SWAYAM Plus Data Engineer / AI Engineer
+
+Tinkering Lab:
+- User Interface Design using Flutter / SWAYAM Plus Android Application Development (with Flutter)
+
+Other:
+- Evaluation of Community Service Project Internship
+
+Third Year - II Semester
+
+Professional Core:
+- Deep Learning
+- Operating Systems
+- Data Visualization
+- Deep Learning Lab
+- Data Visualization Lab
+
+Professional Elective-II:
+- Social Media Analytics
+- Cryptography & Network Security
+- Recommender Systems
+- Cloud Computing
+- Sensor Networks
+
+Professional Elective-III:
+- Software Project Management
+- Quantum Computing
+- Computer Vision
+- NoSQL databases
+- Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS
+
+Open Elective-II:
+- Open Elective-II (options not specified on this page)
+
+Skill Enhancement:
+- Soft skills
+
+Audit Course:
+- Technical Paper Writing & IPR",Success,,1.0,"Machine Learning, Deep Learning, Operating Systems, Software Engineering",0.0,540.14,540.14,0.0,"8, 9"
+14,Hard,What are the laboratory courses in both third-year semesters?,"
+Third Year - I Semester
+
+Professional Core:
+- Machine Learning
+- Computer Networks
+- Software Engineering
+- Machine Learning Lab
+- Computer Networks Lab
+
+Tinkering Lab:
+- User Interface Design using Flutter / SWAYAM Plus Android Application Development (with Flutter)
+
+Third Year - II Semester
+
+Professional Core:
+- Deep Learning
+- Operating Systems
+- Data Visualization
+- Deep Learning Lab
+- Data Visualization Lab",Success,,1.0,"Machine Learning Lab, Computer Networks Lab, Deep Learning Lab, Data Visualization Lab",0.0,540.14,540.14,0.0,"8, 9"
+15,Hard,What is the credit allocation for the first semester of third year?,"
+Third Year - I Semester
+Total Credits: 23",Success,,1.0,23,0.0,540.14,540.14,0.0,8
+16,Hard,Explain the topics covered in Unit I of Machine Learning.,"Unit I of Machine Learning covers the following topics:
+
+- Evolution of Machine Learning
+- Paradigms for Machine Learning
+- Learning by Rote
+- Learning by Induction
+- Reinforcement Learning
+- Types of Data
+- Matching
+- Stages in Machine Learning
+- Data Acquisition
+- Feature Engineering
+- Data Representation
+- Model Selection
+- Model Learning
+- Model Evaluation
+- Model Prediction
+- Search and Learning
+- Data Sets",Success,,1.0,"Machine Learning, Unit I",8.01,540.14,540.16,0.02,125
+17,Hard,Explain the topics covered in Unit II of Computer Networks.,"Unit II of Computer Networks covers the following topics:
+
+1. **Transmission Media**: Discusses both Guided and Un-guided media.
+2. **Data Link Layer Design Issues**: Addresses design challenges and considerations for the Data Link Layer.
+3. **Services Provided to the Network Layer**: Explains the services offered by the Data Link Layer to the Network Layer.
+4. **Error Detecting and Error Correcting Codes**: Introduces error detection and correction techniques.
+5. **Elementary Data Link Protocols**: Covers fundamental protocols such as HDLC and PPP.
+6. **Sliding Window Protocols**: Discusses protocols that use sliding window mechanisms.
+7. **Wired LANs**: Focuses on Ethernet, Fast Ethernet, and Gigabit Ethernet as examples of wired local area networks.",Success,,1.0,"Computer Networks, Unit II",11.91,540.16,540.16,0.0,127
+18,Hard,Explain the topics covered in Unit III of Software Engineering.,"Unit III of Software Engineering covers the following topics:
+
+1. Overview of the design process
+2. How to characterize a good software design
+3. Layered arrangement of modules
+4. Cohesion and Coupling approaches to software design
+5. Agility: Agility and the Cost of Change
+6. Agile Process
+7. Extreme Programming (XP)
+8. Other Agile Process Models
+9. Tool Set for the Agile Process (Text Book 2)
+10. Function-Oriented Software Design
+11. SA/SD methodology
+12. Structured analysis
+13. Developing the DFD model of a system
+14. Structured design
+15. Detailed design
+16. Design Review",Success,,1.0,"Software Engineering, Unit III",11.46,540.16,540.11,-0.05,129
+19,Hard,What are the open elective choices and skill enhancement courses in both semesters?,"
+Third Year - I Semester
+
+Open Elective-I:
+- Offered by Other Departments OR Entrepreneur Development & Venture Creation (ED&VC)
+
+Skill Enhancement:
+- Full Stack Development-I / SWAYAM Plus Data Engineer / AI Engineer
+
+Third Year - II Semester
+
+Open Elective-II:
+- Open Elective-II (options not specified on this page)
+
+Skill Enhancement:
+- Soft skills",Success,,1.0,"Open Elective, Skill Enhancement, Soft skills",0.0,540.11,540.11,0.0,"8, 9"
+20,Hard,Which courses in third year are practical or laboratory based?,"
+Third Year - I Semester
+
+Professional Core:
+- Machine Learning
+- Computer Networks
+- Software Engineering
+- Machine Learning Lab
+- Computer Networks Lab
+
+Professional Elective-I:
+- Automata Theory & Compiler Design
+- Object Oriented Analysis and Design
+- Soft Computing
+- Internet of Things
+- Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS
+
+Open Elective-I:
+- Offered by Other Departments OR Entrepreneur Development & Venture Creation (ED&VC)
+
+Skill Enhancement:
+- Full Stack Development-I / SWAYAM Plus Data Engineer / AI Engineer
+
+Tinkering Lab:
+- User Interface Design using Flutter / SWAYAM Plus Android Application Development (with Flutter)
+
+Other:
+- Evaluation of Community Service Project Internship
+
+Third Year - II Semester
+
+Professional Core:
+- Deep Learning
+- Operating Systems
+- Data Visualization
+- Deep Learning Lab
+- Data Visualization Lab
+
+Professional Elective-II:
+- Social Media Analytics
+- Cryptography & Network Security
+- Recommender Systems
+- Cloud Computing
+- Sensor Networks
+
+Professional Elective-III:
+- Software Project Management
+- Quantum Computing
+- Computer Vision
+- NoSQL databases
+- Any of the 12-Week SWAYAM/NPTEL courses suggested by the BoS
+
+Open Elective-II:
+- Open Elective-II (options not specified on this page)
+
+Skill Enhancement:
+- Soft skills
+
+Audit Course:
+- Technical Paper Writing & IPR",Success,,1.0,"Lab, Tinkering Lab",0.0,540.11,540.11,0.0,"8, 9"
+21,Unanswerable,What is the placement percentage of CSE Data Science students in 2026?,The document does not provide specific information about the placement percentage of CSE Data Science students in 2026.,Success,,0.333,does not provide,10.22,540.11,540.46,0.35,"2, 5, 7, 77, 103"
+22,Unanswerable,Who is the highest-paid recruiter at this college?,"Based on the information provided, there is no specific mention of the highest-paid recruiter at RISE Krishna Sai Prakasam Group of Institutions (Autonomous) Ongole B.TECH COPUTER SCIENCE ENGINEERING (Data Science). The document does not contain any details about salaries or compensation for recruiters at this institution.",Success,,0.333,not contain,14.39,540.46,541.48,1.02,"6, 7, 9, 47, 124"
+23,Unanswerable,What is the average salary package of graduates?,"Based on the information provided, there is no specific mention of average salary packages for graduates. The document does not contain any data or statistics related to the average salary of graduates.",Success,,0.333,not contain,14.65,541.48,541.56,0.08,"4, 6, 7, 8, 181"
+24,Unanswerable,How many students got placed in Google in 2026?,"Based on the information provided, there is no specific data or passage that mentions how many students from RISE Krishna Sai Prakasam Group of Institutions (Autonomous) Ongole B.TECH Computer Science Engineering (Data Science) got placed in Google in 2026. The document does not contain any information related to placement statistics or specific placements in Google or any other company. Therefore, the answer is not available from the given passages.",Success,,0.333,not contain,9.44,541.56,541.52,-0.04,"9, 164, 166, 173, 180"
+25,Unanswerable,What is the exact date of the next campus recruitment drive?,The document does not provide any specific information about the date of the next campus recruitment drive.,Success,,0.333,does not provide,5.01,541.52,541.57,0.05,"1, 166, 168, 173, 180"
